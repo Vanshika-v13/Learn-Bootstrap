@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="Libraries/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="Css/style.css" />
+    <meta name="theme-color" content="#4f46e5" />
+  </head>
+
+  <body>
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav-logo">Vanshika Verma</a>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-list grid">
+            <li class="nav-item">
+              <a href="#home" class="nav-link"
+                ><i class="fa-solid fa-house nav-icon"></i> Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link"
+                ><i class="fa-solid fa-user nav-icon"></i> About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#skills" class="nav-link"
+                ><i class="fa-solid fa-file nav-icon"></i> Skills</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#services" class="nav-link"
+                ><i class="fa-solid fa-briefcase nav-icon"></i> Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#portfolio" class="nav-link"
+                ><i class="fa-solid fa-image nav-icon"></i> Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link"
+                ><i class="fa-solid fa-message nav-icon"></i> Contact</a
+              >
+            </li>
+          </ul>
+          <i class="fa-solid fa-xmark nav-close" id="nav-close"></i>
+        </div>
+
+        <div class="nav-btns">
+          <!-- theme btn  -->
+          <i class="fa-regular fa-moon change-theme" id="theme-button"></i>
+
+          <div class="nav-toggle" id="nav-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="home section" id="home">
+        <div class="home-container container grid">
+          <div class="home-content grid">
+            <!-- Home Image -->
+            <div class="home-img">
+              <div class="home-blob">
+                <img
+                  src="Assets/avatarofMe.jpg"
+                  alt="me"
+                  class="home-blob-img"
+                />
+              </div>
+            </div>
+
+            <!-- Home Data -->
+            <div class="home-data">
+              <h1 class="home-title">Hi, Vanshika Verma</h1>
+              <h3 class="home-subtitle">
+                <span id="typing"></span>
+              </h3>
+              <p class="home-description">
+                Full-Stack Developer passionate about scalable apps and clean
+                code
+              </p>
+
+              <!-- Social Icons (moved here) -->
+              <div class="home-social-inline">
+                <a
+                  href="https://www.linkedin.com/in/vanshika13/"
+                  target="_blank"
+                  class="home-social-icon"
+                >
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="#" target="_blank" class="home-social-icon">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  class="home-social-icon"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+              <!-- Contact Button -->
+              <a href="#contact" class="button button-flex">
+                Contact Me <i class="fa-regular fa-envelope button-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Scroll Down Centered -->
+          <div class="home-scroll center">
+            <a href="#about" class="home-scroll-button button-flex">
+              <img
+                class="home-scroll-mouse"
+                src="Assets/mouse.png"
+                alt=""
+                loading="lazy"
+              />
+              <span class="home-scroll-name">Scroll down</span>
+              <i class="fa-solid fa-angles-down home-scroll-arrow"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <span class="section-subtitle">My Introduction</span>
+
+        <div class="about-container container grid">
+          <img
+            src="Assets/Icons/developer5.webp"
+            alt=""
+            class="about-img"
+            loading="lazy"
+          />
+
+          <div class="about-data">
+            <div class="about-description">
+              <p>
+                A dedicated <b>Full-Stack Developer</b> skilled in
+                <b>Java, C++, Node.js, and MongoDB</b>. I specialize in building
+                <b>secure backends</b> and <b>responsive user interfaces</b>
+                that deliver seamless digital experiences.
+              </p>
+
+              <p>
+                With expertise in
+                <b
+                  >REST APIs, modern frontend technologies, and CS
+                  fundamentals</b
+                >, I focus on clean coding, problem-solving, and efficiency.
+              </p>
+
+              <p>
+                Proficient in
+                <b>Git, GitHub, Docker (basic), Postman, and Agile practices</b
+                >, I thrive in collaborative environments while continuously
+                refining my skills.
+              </p>
+            </div>
+
+            <div class="about-info">
+              <div>
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span class="about-info-title">9.19</span>
+                <span class="about-info-name">CGPA<br />(Till Now)</span>
+              </div>
+              <div>
+                <i class="fa-solid fa-code"></i>
+                <span class="about-info-title">10+</span>
+                <span class="about-info-name">Projects<br />Completed</span>
+              </div>
+              <div>
+                <i class="fa-solid fa-laptop-code"></i>
+                <span class="about-info-title">8+</span>
+                <span class="about-info-name">Skills<br />Mastered</span>
+              </div>
+            </div>
+
+            <div class="about-buttons">
+              <a
+                download
+                href="Assets/VanshikaVerma-Resume.pdf"
+                class="button button-flex"
+              >
+                Download Resume
+                <i class="fa-solid fa-file-arrow-down button-icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- skills and qualification  -->
+      <section class="skills section" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <span class="section-subtitle">My Technical Skills</span>
+        <div class="skills-content container">
+          <div class="skills-name">HTML</div>
+          <div class="skills-name">CSS</div>
+          <div class="skills-name">JavaScript</div>
+          <div class="skills-name">React JS</div>
+          <div class="skills-name">Tailwind CSS</div>
+          <div class="skills-name">Bootstrap</div>
+          <div class="skills-name">Node JS</div>
+          <div class="skills-name">Express JS</div>
+          <div class="skills-name">MongoDB</div>
+          <div class="skills-name">C</div>
+          <div class="skills-name">JAVA</div>
+          <div class="skills-name">C++</div>
+        </div>
+      </section>
+      <section class="qualification section">
+        <h2 class="section-title">Qualification</h2>
+        <span class="section-subtitle">My journey</span>
+
+        <div class="qualification-container container">
+          <div class="qualification-tabs">
+            <div
+              class="qualification-button button-flex qualification-active"
+              data-target="#education"
+            >
+              <i class="fa-solid fa-graduation-cap qualification-icon"></i>
+              Education
+            </div>
+            <div class="qualification-button button-flex" data-target="#work">
+              <i class="fa-solid fa-briefcase qualification-icon"></i>
+              Work
+            </div>
+          </div>
+
+          <div class="qualification-section">
+            <div
+              class="qualification-content qualification-active"
+              data-content
+              id="education"
+            >
+              <!-- qualifi 1 -->
+              <div class="qualification-data">
+                <div>
+                  <h3 class="qualification-title">
+                    Computer Science Engineering
+                  </h3>
+                  <span class="qualification-subtitle">Amity University</span>
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2023-2027
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification-round"></span>
+                  <span class="qualification-line"></span>
+                </div>
+              </div>
+
+              <!-- qualifi 2 -->
+
+              <div class="qualification-data">
+                <div></div>
+
+                <div>
+                  <span class="qualification-round"></span>
+                  <span class="qualification-line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification-title">
+                    Full Stack Web Development
+                  </h3>
+                  <span class="qualification-subtitle"></span>
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2023 - 2025
+                  </div>
+                </div>
+              </div>
+
+              <!-- qualifi 3 -->
+
+              <div class="qualification-data">
+                <div>
+                  <h3 class="qualification-title">
+                    Data Structures & Algorithm
+                  </h3>
+                  <span class="qualification-subtitle"></span>
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2024 - Present
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification-round"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- qualific content 2  -->
+            <div class="qualification-content" data-content id="work">
+              <!-- qualifi 1 -->
+              <div class="qualification-data">
+                <div>
+                  <h3 class="qualification-title">Building Projects</h3>
+                  <span class="qualification-subtitle">Full Stack</span>
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2024 - Present
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification-round"></span>
+                  <span class="qualification-line"></span>
+                </div>
+              </div>
+
+              <!-- qualifi 2 -->
+
+              <div class="qualification-data">
+                <div></div>
+
+                <div>
+                  <span class="qualification-round"></span>
+                  <span class="qualification-line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification-title">Ui/Ux Designer</h3>
+                  <span class="qualification-subtitle">Freelancer</span>
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2024 - Present
+                  </div>
+                </div>
+              </div>
+
+              <!-- qualifi 3 -->
+
+              <div class="qualification-data">
+                <div>
+                  <h3 class="qualification-title">Git & GitHub Contributor</h3>
+                  <span class="qualification-subtitle"
+                    >Open Source & Personal Repos</span
+                  >
+                  <div class="qualification-date">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    2023 - Present
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification-round"></span>
+                  <!-- <span class="qualification-line"></span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <h2 class="section-title">Services</h2>
+        <span class="section-subtitle">What I offer</span>
+
+        <div class="services-container container grid">
+          <!-- service 1  -->
+          <div class="services-content">
+            <div>
+              <i class="fa-solid fa-code services-icon"></i>
+
+              <h3 class="services-title">
+                Frontend <br />
+                Developer
+              </h3>
+            </div>
+            <span
+              class="button button-flex button-small button-link services-button"
+            >
+              View more
+              <i class="fa-solid fa-arrow-right button-icon"></i>
+            </span>
+
+            <div class="services-box">
+              <div class="services-box-content">
+                <h4 class="services-box-title">
+                  Frontend <br />
+                  Developer
+                </h4>
+                <i class="fa-solid fa-xmark services-box-close"></i>
+
+                <ul class="services-box-services grid">
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Responsive and modern websites</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Clean UI/UX with animations</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Mobile-friendly design</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Landing pages & dashboards/p></p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- service 2  -->
+          <div class="services-content">
+            <div>
+              <i class="fa-solid fa-database services-icon"></i>
+              <h3 class="services-title">
+                Backend <br />
+                Development
+              </h3>
+            </div>
+            <span
+              class="button button-flex button-small button-link services-button"
+            >
+              View more
+              <i class="fa-solid fa-arrow-right button-icon"></i>
+            </span>
+
+            <div class="services-box">
+              <div class="services-box-content">
+                <h4 class="services-box-title">
+                  Backend <br />
+                  Development
+                </h4>
+                <i class="fa-solid fa-xmark services-box-close"></i>
+
+                <ul class="services-box-services grid">
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Secure and scalable APIs with Node.js & Express</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Database design with MongoDB & Mongoose</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Authentication & authorization systems</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Integration with third-party APIs & services</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- service 3  -->
+          <div class="services-content">
+            <div>
+              <i class="fa-solid fa-briefcase services-icon"></i>
+              <h3 class="services-title">
+                Freelancing <br />
+                Services
+              </h3>
+            </div>
+            <span
+              class="button button-flex button-small button-link services-button"
+            >
+              View more
+              <i class="fa-solid fa-arrow-right button-icon"></i>
+            </span>
+
+            <div class="services-box">
+              <div class="services-box-content">
+                <h4 class="services-box-title">
+                  Freelancing <br />
+                  Services
+                </h4>
+                <i class="fa-solid fa-xmark services-box-close"></i>
+
+                <ul class="services-box-services grid">
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>End-to-end web development solutions</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Custom websites, blogs & e-commerce platforms</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Client-focused & deadline-oriented delivery</p>
+                  </li>
+                  <li class="services-box-list">
+                    <i
+                      class="fa-regular fa-circle-check services-list-icon"
+                    ></i>
+                    <p>Remote collaboration (GitHub, Trello, Figma)</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- portfolio -->
+      <section class="portfolio section" id="portfolio">
+        <h2 class="section-title">Projects</h2>
+        <span class="section-subtitle">Most recent work</span>
+
+        <div class="portfolio-container container swiper">
+          <div class="swiper-wrapper">
+            <!-- project1  -->
+            <div class="portfolio-content grid swiper-slide">
+              <img src="Assets/image1.png" alt="" class="portfolio-img" />
+
+              <div class="portfolio-data">
+                <h3 class="portfolio-title">Scatch – E-commerce Website</h3>
+                <p class="portfolio-description">
+                  Developed a responsive e-commerce backend with cart
+                  management, filters, user profiles, and order tracking,
+                  following best practices and modern industry trends.
+                </p>
+                <a
+                  href="https://scatch-ecommerce-1-8wy2.onrender.com/"
+                  target="_blank"
+                  class="button button-flex button-small portfolio-button"
+                  >Project Link
+                  <i class="fa-solid fa-arrow-right button-icon"></i
+                ></a>
+              </div>
+            </div>
+            <!-- project2  -->
+            <div class="portfolio-content grid swiper-slide">
+              <img src="Assets/image2.png" alt="" class="portfolio-img" />
+
+              <div class="portfolio-data">
+                <h3 class="portfolio-title">
+                  Blogify – Full-Stack Blogging Platform
+                </h3>
+                <p class="portfolio-description">
+                  Built a secure, user-authenticated blogging platform with
+                  Node.js, implementing session cookies, token-based
+                  authentication, and clean, maintainable code aligned with CS
+                  principles.
+                </p>
+                <a
+                  href="https://blogging-project-5.onrender.com/"
+                  target="_blank"
+                  class="button button-flex button-small portfolio-button"
+                  >Project Link
+                  <i class="fa-solid fa-arrow-right button-icon"></i
+                ></a>
+              </div>
+            </div>
+            <!-- project3  -->
+            <div class="portfolio-content grid swiper-slide">
+              <img src="Assets/image3.png" alt="" class="portfolio-img" />
+
+              <div class="portfolio-data">
+                <h3 class="portfolio-title">Shortify – URL Shortener Tool</h3>
+                <p class="portfolio-description">
+                  Created a URL shortening microservice with redirect logic and
+                  analytics tracking, applying backend patterns and modern web
+                  development techniques.
+                </p>
+                <a
+                  href="https://url-shortener-application-gbsr.onrender.com/"
+                  target="_blank"
+                  class="button button-flex button-small portfolio-button"
+                  >Project Link
+                  <i class="fa-solid fa-arrow-right button-icon"></i
+                ></a>
+              </div>
+            </div>
+            <!-- project 4 -->
+            <div class="portfolio-content grid swiper-slide">
+              <img src="Assets/image4.png" alt="" class="portfolio-img" />
+
+              <div class="portfolio-data">
+                <h3 class="portfolio-title">PinIt – Pinterest Clone</h3>
+                <p class="portfolio-description">
+                  Implemented core social media features like real-time likes,
+                  image sharing, and comments with MongoDB and REST APIs, while
+                  enhancing backend reliability and collaboration.
+                </p>
+                <a
+                  href="https://pinterest-clone-2-ec7q.onrender.com/"
+                  target="_blank"
+                  class="button button-flex button-small portfolio-button"
+                  >Project Link
+                  <i class="fa-solid fa-arrow-right button-icon"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-angles">
+            <div class="swiper-button-next">
+              <i class="fa-solid fa-angle-right swiper-icon"></i>
+            </div>
+            <div class="swiper-button-prev">
+              <i class="fa-solid fa-angle-left swiper-icon"></i>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <section class="project-contact section">
+        <div class="project-bg">
+          <div class="project-container container grid">
+            <div class="project-data">
+              <h2 class="project-title">Ready to start your next project?</h2>
+              <p class="project-description">
+               Let’s build something amazing together.
+              </p>
+              <a href="#contact" class="button button-flex button-white"
+                >Contact Me
+                <i
+                  class="fa-regular fa-comment-dots project-icon button-icon"
+                ></i>
+              </a>
+            </div>
+            <img
+              src="Assets/Icons/contactme.png"
+              alt=""
+              class="project-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+    
+      </section>
+
+    
+
+      <!-- contact me  -->
+      <section class="contact section" id="contact">
+        <h2 class="section-title">Contact me</h2>
+        <span class="section-subtitle">Get in touch</span>
+
+        <div class="contact-container container grid">
+          <div>
+            <div class="contact-info">
+              <i class="fa-regular fa-envelope contact-icon"></i>
+              <div>
+                <h3 class="contact-title">Email</h3>
+                <a
+                  href="mailto:vanshikaverma1310@gmail.com"
+                  target="_blank"
+                  class="contact-subtitle"
+                  >vanshikaverma1310@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-info">
+              <i class="fa-brands fa-linkedin-in contact-icon"></i>
+              <div>
+                <h3 class="contact-title">Linkedin</h3>
+                <a
+                  class="contact-subtitle"
+                  href="https://www.linkedin.com/in/vanshika13/"
+                  target="_blank"
+                  >Vanshika Verma</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer  -->
+      <footer class="footer">
+        <div class="footer-bg">
+          <div class="footer-container container grid">
+            <div>
+              <h1 class="footer-title">Vanshika Verma</h1>
+              <span class="footer-subtitle">Software Developer</span>
+            </div>
+            <ul class="footer-links">
+              <li>
+                <a href="#services" class="footer-link">Services</a>
+              </li>
+              <li>
+                <a href="#portfolio" class="footer-link">Portfolio</a>
+              </li>
+              <li>
+                <a href="#contact" class="footer-link">Contact</a>
+              </li>
+            </ul>
+
+            <div class="footer-socials">
+              <a
+                href="https://www.linkedin.com/in/vanshika13/"
+                target="_blank"
+                class="footer-social"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a
+                href="https://github.com/Vanshika-v13"
+                target="_blank"
+                target="_blank"
+                class="footer-social"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <!-- <a href="#" target="_blank" class="footer-social">
+                <i class="fa-brands fa-instagram"></i>
+              </a> -->
+            </div>
+          </div>
+          <p class="footer-copy">By Vanshika Verma - Code with Vanshika</p>
+        </div>
+      </footer>
+    </main>
+
+    <a href="#home" class="scrollup" id="scroll-up">
+      <i class="fa-solid fa-arrow-up scroll-up-icon"></i>
+    </a>
+    <script src="Libraries/swiper-bundle.min.js"></script>
+    <script
+      src="https://kit.fontawesome.com/9b634c15bd.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+    <script>
+      const roles = [
+        "Full-Stack Developer",
+        "Backend Developer",
+        "Problem Solver",
+        "API Developer",
+        "Database Enthusiast",
+      ];
+      let i = 0;
+      let j = 0;
+      let currentRole = "";
+      let isDeleting = false;
+
+      function typeEffect() {
+        if (i < roles.length) {
+          if (!isDeleting && j <= roles[i].length) {
+            currentRole = roles[i].substring(0, j++);
+            document.getElementById("typing").textContent = currentRole;
+          } else if (isDeleting && j >= 0) {
+            currentRole = roles[i].substring(0, j--);
+            document.getElementById("typing").textContent = currentRole;
+          }
+          if (j === roles[i].length + 1) {
+            isDeleting = true;
+            setTimeout(typeEffect, 1000);
+            return;
+          } else if (j < 0) {
+            isDeleting = false;
+            i++;
+            if (i === roles.length) i = 0;
+          }
+          setTimeout(typeEffect, isDeleting ? 80 : 150);
+        }
+      }
+      typeEffect();
+    </script>
+    <script>
+      const sections = document.querySelectorAll("section[id]");
+      window.addEventListener("scroll", navHighlighter);
+
+      function navHighlighter() {
+        let scrollY = window.pageYOffset;
+
+        sections.forEach((current) => {
+          const sectionHeight = current.offsetHeight;
+          const sectionTop = current.offsetTop - 50;
+          const sectionId = current.getAttribute("id");
+          const navLink = document.querySelector(
+            `.nav-menu a[href*="${sectionId}"]`
+          );
+
+          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+            navLink.classList.add("active-link");
+          } else {
+            navLink.classList.remove("active-link");
+          }
+        });
+      }
+      function scrollHeader() {
+        const header = document.getElementById("header");
+        if (this.scrollY >= 80) header.classList.add("scroll-header");
+        else header.classList.remove("scroll-header");
+      }
+      window.addEventListener("scroll", scrollHeader);
+
+      const swiper = new Swiper(".portfolio-container", {
+        loop: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+  </body>
+</html>
